@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简洁博客</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <nav>
+            <div class="logo">我的博客</div>
+            <ul class="nav-menu">
+                <li><a href="#" data-page="home">首页</a></li>
+                <li><a href="#" data-page="articles">文章</a></li>
+                <li><a href="#" data-page="about">关于</a></li>
+            </ul>
+            <div class="search">
+                <input type="text" id="search" placeholder="搜索...">
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主要内容 -->
+    <main>
+        <!-- 首页 -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <h1>欢迎来到我的博客</h1>
+                <p>分享知识与思考</p>
+            </div>
+            
+            <div class="content">
+                <div class="main">
+                    <h2>最新文章</h2>
+                    <div id="articles-list">
+                        <!-- 文章列表 -->
+                    </div>
+                </div>
+                
+                <div class="sidebar">
+                    <div class="widget">
+                        <h3>热门文章</h3>
+                        <div id="popular-list">
+                            <!-- 热门文章 -->
+                        </div>
+                    </div>
+                    
+                    <div class="widget">
+                        <h3>标签</h3>
+                        <div id="tags">
+                            <!-- 标签 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 文章详情 -->
+        <section id="article-detail" class="page">
+            <button class="back" onclick="goHome()">← 返回</button>
+            <h1 id="article-title"></h1>
+            <div class="meta">
+                <span id="article-date"></span>
+                <span id="article-category"></span>
+            </div>
+            <div id="article-content"></div>
+            
+            <div class="comments">
+                <h3>评论</h3>
+                <div id="comments-list"></div>
+                <form id="comment-form">
+                    <input type="text" id="name" placeholder="姓名" required>
+                    <textarea id="comment" placeholder="评论..." required></textarea>
+                    <button type="submit">提交</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- 关于页面 -->
+        <section id="about" class="page">
+            <h1>关于我</h1>
+            <div class="about-content">
+                <img src="https://picsum.photos/150/150" alt="头像">
+                <div>
+                    <p>我是热爱技术的开发者，喜欢分享知识和经验。</p>
+                    <p>专注于前端开发和Web技术。</p>
+                </div>
+            </div>
+            <div class="skills">
+                <span>JavaScript</span>
+                <span>HTML/CSS</span>
+                <span>React</span>
+                <span>Node.js</span>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>© 2023 简洁博客</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

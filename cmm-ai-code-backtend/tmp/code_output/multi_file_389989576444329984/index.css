@@ -1,0 +1,16 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; }
+header { background: #333; color: white; padding: 1rem; }
+nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.nav-links a { color: white; margin-left: 1rem; text-decoration: none; }
+#search { padding: 0.5rem; margin-left: 1rem; }
+main { padding: 2rem; max-width: 1200px; margin: 0 auto; }
+.page { display: none; }
+.page.active { display: block; }
+.articles { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+.article-card { border: 1px solid #ddd; padding: 1rem; border-radius: 5px; cursor: pointer; }
+footer { text-align: center; padding: 1rem; background: #f4f4f4; }
+@media (max-width: 768px) {
+    nav { flex-direction: column; gap: 1rem; }
+    .articles { grid-template-columns: 1fr; }
+}

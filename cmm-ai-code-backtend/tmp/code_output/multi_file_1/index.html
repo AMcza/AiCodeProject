@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1>Task Tracker</h1>
+        <p>Keep track of your daily tasks and stay organized.</p>
+    </header>
+    <main>
+        <section class="task-input">
+            <h2>Add a New Task</h2>
+            <form id="task-form">
+                <input type="text" id="task-title" placeholder="Enter task title" required>
+                <textarea id="task-description" placeholder="Enter task description (optional)"></textarea>
+                <input type="date" id="task-due" required>
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+        <section class="task-list">
+            <h2>Your Tasks</h2>
+            <div id="tasks-container">
+                <!-- Tasks will be dynamically added here -->
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Task Tracker. All rights reserved.</p>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>极简 Vue 日历</title>
+  <!-- 外部样式 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 日历卡片 -->
+    <div class="calendar-card">
+      <!-- 月份切换栏 -->
+      <div class="calendar-header">
+        <button class="btn-month" @click="prevMonth">&lt;</button>
+        <h2 class="month-title">{{ year }} 年 {{ month }} 月</h2>
+        <button class="btn-month" @click="nextMonth">&gt;</button>
+      </div>
+
+      <!-- 星期行 -->
+      <div class="weekdays">
+        <span v-for="day in weekDays" :key="day" class="weekday-cell">{{ day }}</span>
+      </div>
+
+      <!-- 日期网格 -->
+      <div class="days-grid">
+        <div
+          v-for="(dayObj, idx) in daysArray"
+          :key="idx"
+          class="day-cell"
+          :class="{
+            'day-empty': dayObj.empty,
+            'day-today': dayObj.isToday,
+            'day-selected': dayObj.isSelected,
+            'day-other-month': dayObj.otherMonth
+          }"
+          @click="selectDate(dayObj)"
+          v-text="dayObj.empty ? '' : dayObj.day"
+        ></div>
+      </div>
+
+      <!-- 底部显示选中的日期 -->
+      <div class="calendar-footer">
+        <span v-if="selectedDateText">📅 选中日期：{{ selectedDateText }}</span>
+        <span v-else>点击任意日期</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 引入 Vue 3 (仅用于演示，符合原生限制：使用 CDN 但属于必须的框架，此处已最小化) -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <!-- 外部脚本 -->
+  <script src="script.js"></script>
+</body>
+</html>

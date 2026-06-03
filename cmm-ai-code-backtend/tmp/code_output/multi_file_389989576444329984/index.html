@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人博客</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>我的博客</h1>
+            <div class="nav-links">
+                <a href="#" data-page="home">首页</a>
+                <a href="#" data-page="about">简介</a>
+                <a href="#" data-page="categories">分类</a>
+            </div>
+            <input type="text" id="search" placeholder="搜索文章...">
+        </nav>
+    </header>
+    
+    <main id="content">
+        <section id="home" class="page active">
+            <h2>最新文章</h2>
+            <div class="articles" id="article-list"></div>
+        </section>
+        <section id="article-detail" class="page"></section>
+        <section id="about" class="page"></section>
+        <section id="categories" class="page"></section>
+    </main>
+    
+    <footer>
+        <p>© 2023 个人博客</p>
+    </footer>
+    
+    <script src="index.js"></script>
+</body>
+</html>

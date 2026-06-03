@@ -1,0 +1,11 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5; }
+.container { max-width: 500px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+h1 { margin-bottom: 20px; text-align: center; color: #333; }
+.input-section { display: flex; gap: 10px; margin-bottom: 20px; }
+#taskInput { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 4px; }
+#addBtn { padding: 10px 20px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+#addBtn:hover { background: #0056b3; }
+#taskList { list-style: none; }
+.task-item { display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #eee; }
+.delete-btn { color: #dc3545; cursor: pointer; background: none; border: none; font-size: 18px; }
